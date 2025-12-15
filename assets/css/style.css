@@ -1,3 +1,14 @@
 body{
     background-color: rgb(189, 215, 248);
 }
+
+body.dark-mode {
+    background-color: #333;
+    color: #fff;
+}
+
+/* Estilos específicos para elementos en modo oscuro */
+.dark-mode .card {
+    background-color: #444;
+}
+
