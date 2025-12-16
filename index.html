@@ -17,7 +17,7 @@
     <div class="collapse navbar-collapse" id="navbarNavAltMarkup">
       <div class="navbar-nav">
         <a class="nav-link active" aria-current="page" href="#">Inicio</a>
-        <a class="nav-link" href="#">Sobre mí</a>
+        <a class="nav-link" href="#sobremi">Sobre mí</a>
         <a class="nav-link" href="#contacto">Contacto</a>
         
           <button class="btn btn-sm btn-outline-secondary" type="button" id="tema">Cambiar tema</button>
@@ -34,17 +34,52 @@
         <img src="assets/img/logo fondo central sin letras.png" alt="Mi cara" width="12%">
         <h1>¡Hola! Soy Mara</h1>
     </div>
-    <p class="mx-3 my-2">Estoy aprendiendo a programar, esta es mi primera página portafolio. Estoy pensando como enchularla. No es mucho, pero es trabajo honesto.</p>
+    <p class="mx-3 my-2">Estoy aprendiendo a programar, esta es mi primera página portafolio. No es mucho, pero es trabajo honesto.</p>
 
     <div class="mx-3 container" id="sobremi">
       <h3>Sobre mí</h3>
       <p>Me llamo Mara O. Rosales. Estudie artes visuales y actualmente me dedico a vender papeleria en ferias y online
       </p>
       <p>Estoy aprendiendo sobre programacion, esta pagina la estoy haciendo desde el codigo. No se muy bien que poner en informacion sobre mi</p>
+    
+   <div class="container"> 
+        <table class="table table-hover table-primary mb-5">
+  <thead>
+        <tr>
+            <th scope="col">#</th>
+            <th scope="col">First</th>
+            <th scope="col">Last</th>
+            <th scope="col">Handle</th>
+        </tr>
+   </thead>
+        <tbody>
+            <tr>
+                <th scope="row">1</th>
+                <td>Mark</td>
+                <td>Otto</td>
+                <td>@mdo</td>
+            </tr>
+            <tr>
+                <th scope="row">2</th>
+                <td>Jacob</td>
+                <td>Thornton</td>
+                <td>@fat</td>
+            </tr>
+            <tr>
+                <th scope="row">3</th>
+                <td>John</td>
+                <td>Doe</td>
+                <td>@social</td>
+            </tr>
+        </tbody>
+  </table>   <div class="container"> 
+
+
+
     </div>
 
 
-<div class="contacto-mensaje">
+
   <ul class="list-group-flush w-50" id="contacto">
     <h4>¡Contactame!</h4>
     <a href="mailto:maradubidu@gmail.com" target="_blank" class="list-group-item list-group-item-action"> 
@@ -67,16 +102,23 @@
 
   <div class="mx-3 container">
     <h5>¿Prefieres que yo te contacte?</h5>
+    <form id="formulario" class="form" action="">
     <div class="mb-3 col-6">
-      <label for="exampleFormControlInput1" class="form-label">Correo</label>
-      <input type="email" class="form-control" id="exampleFormControlInput1" placeholder="hola@tumail.com">
+      <label for="name" class="form-label">Nombre</label>
+      <input class="form-control" id="name" placeholder="Juanito Jhones">
+    </div>
+    <div class="mb-3 col-6">
+      <label for="email" class="form-label">Correo</label>
+      <input type="email" class="form-control" id="email" placeholder="hola@tumail.com">
     </div>
       <div class="mb-3 col-6">
-        <label for="exampleFormControlTextarea1" class="form-label">Escribeme tus dudas</label>
-        <textarea class="form-control" id="exampleFormControlTextarea1" rows="3"></textarea>
+        <label for="areaTexto" class="form-label">Escribeme tus dudas</label>
+        <textarea class="form-control" id="areaTexto" rows="3"></textarea>
       </div>
+      <button id="boton" class="mb-5" type="submit">Enviar Mensaje</button>
     </div>
-</div>
+  </form>
+
 
 
 
