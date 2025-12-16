@@ -1,5 +1,5 @@
 body{
-    background-color: rgb(189, 215, 248);
+    background-color: rgb(201, 217, 238);
 }
 
 body.dark-mode {
@@ -7,10 +7,16 @@ body.dark-mode {
     color: #fff;
 }
 
-/* Estilos específicos para elementos en modo oscuro */
 .dark-mode .card {
     background-color: #444;
 }
+
+.estilo-parrafo {
+    color: rgb(255, 255, 255);
+    background-color: rgb(26, 26, 54);
+}
+
+
 
 button {
     background-color:  #539dec;

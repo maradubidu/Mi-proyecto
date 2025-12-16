@@ -41,3 +41,19 @@ function emailIsValid(email) {
 })
 
 
+
+    $('#tema').on("click", function(){      
+        $('body').toggleClass("dark-mode");
+        if ($("body").hasClass("dark-mode")) {
+            localStorage.setItem("theme", "dark");
+        }
+        else {
+            localStorage("theme", "light");
+        }
+    });
+
+
+    $('#cambiarTexto').on("click", function(){      //Para apuntar al id hay que escribir #
+        $('#mensaje').text('¡Muejejejeje 🕷!')
+        .addClass("estilo-parrafo")
+    })   
